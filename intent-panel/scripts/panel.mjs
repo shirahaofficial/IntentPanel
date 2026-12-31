@@ -11,7 +11,7 @@ process.on('uncaughtException', (error) => {
   console.error('IntentPanel: ' + error.message)
   process.exit(1)
 })
-const version = '0.1.0'
+const version = '0.1.1'
 if (cmd === '--version') {
   console.log('IntentPanel ' + version)
   process.exit(0)

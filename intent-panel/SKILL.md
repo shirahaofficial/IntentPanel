@@ -1,9 +1,9 @@
 ---
 name: intent-panel
-description: IntentPanel 需求面板。在原聊天中配合需求面板整理需求。面板讨论期间，用户直接提要求、改口、否定或采纳方案时当轮自动记入，无需说“写入”。Use for interactive requirements refinement or continuing an existing requirements panel.
+description: 打开需求面板、帮我整理项目需求、继续上次需求讨论、查看或修改已记录的需求时使用 IntentPanel。Use for "open the requirements panel", "refine my project requirements" or resuming an IntentPanel session. 普通开发与单纯咨询不主动启动。
 ---
 
-在用户当前项目的根目录运行，已有 .intent-panel 时沿用其所在目录，不在 Skill 目录或项目子目录误建数据库。只在已选定的项目内工作，PANEL 代表本 Skill 的 scripts/panel.mjs 带引号绝对路径。需 Node.js 22.13+ 且包含 node:sqlite（已测 26.15.0）。缺失时说明限制，勿擅自安装。首次或断线执行 node PANEL start，私下用 open_in_codex 打开返回的完整 URL（browser，right），工具缺失时提供本机链接。已显示则不重复打开。
+在用户当前项目的根目录运行，已有 .intent-panel 时沿用其所在目录，不在 Skill 目录或项目子目录误建数据库。只在已选定的项目内工作，PANEL 代表本 Skill 的 scripts/panel.mjs 带引号绝对路径。需 Node.js 22.13+ 且包含 node:sqlite（已测 26.15.0）。缺失时说明限制，勿擅自安装。用户只说打开时直接打开已有面板，空项目不要求先填写需求。明确要整理项目需求时，即使没写 Skill 名也主动打开；用户明确只要聊天或不使用面板时不启动。首次或断线执行 node PANEL start，优先用可用的 Codex 内置浏览器工具打开返回的完整 URL（可见，优先右侧）。没有此能力时在当前私聊提供本机链接，提醒勿转发。已显示则不重复打开。
 
 ## 每轮自动记录
 

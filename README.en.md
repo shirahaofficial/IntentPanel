@@ -1,28 +1,41 @@
 # IntentPanel
 
-[简体中文](README.md) · [Download for Windows · v0.1.0](https://github.com/shirahaofficial/IntentPanel/releases/download/v0.1.0/IntentPanel-v0.1.0.zip) · [MIT](LICENSE)
+[简体中文](README.md) · [Download for Windows · v0.1.1](https://github.com/shirahaofficial/IntentPanel/releases/download/v0.1.1/IntentPanel-v0.1.1.zip) · [MIT](LICENSE)
 
 Keep a live requirements list beside your Codex chat. Say “Move the weekly summary to Friday afternoon and add category filters.” Read the changes in place, edit a line or undo a decision.
 
 ![Green additions and blue inline edits](docs/changes.jpg)
 
-Alternatively, install Node.js and paste this into Codex. Choose one installation method and use it for updates and removal.
+## Install and open on Windows
 
-~~~text
-Use $skill-installer to install intent-panel from https://github.com/shirahaofficial/IntentPanel/tree/main/intent-panel and tell me how to open it.
-~~~
+1. Install [Node.js LTS](https://nodejs.org/) with built-in SQLite (22.13 or newer). No extra npm packages or API key.
+2. [Download v0.1.1](https://github.com/shirahaofficial/IntentPanel/releases/download/v0.1.1/IntentPanel-v0.1.1.zip), extract the entire ZIP and double-click **Install.cmd**. Installation is per user. Requirements are per project.
+3. Choose how to open the panel.
 
-## Start on Windows
+| Goal | Entry point |
+| --- | --- |
+| Chat and edit | Open your project in Codex and ask “Open the requirements panel” in a new chat. |
+| View or edit without AI | Press **Win**, search for **IntentPanel** and select the same project root. |
+| Missing Start shortcut | Double-click **Open.cmd** or drag a project folder onto it. |
 
-1. Install Codex and [Node.js LTS](https://nodejs.org/) with built-in SQLite (22.13 or newer). No npm dependencies or separate API key.
-2. Extract the entire release ZIP and double-click **Install.cmd**. Open your project folder in Codex and start a new chat.
-3. Type `$` to find `intent-panel`, or paste this prompt.
+The standalone launcher opens your default browser. Pick the same project root to share saved edits. The agent uses the in-app browser when available, or a local link. The panel UI is in Chinese.
+
+If automatic selection fails, paste the line below even if the dollar menu is missing. Restart Codex if needed. **Check.cmd** verifies installer-managed files and the runtime, not the current Codex session.
 
 ```text
-$intent-panel Open the requirements panel. Help me plan an expense tracker without sign-in. Stay in discussion mode.
+$intent-panel Open the requirements panel and help me refine the project requirements.
 ```
 
-IntentPanel is an Agent Skill. Launch it from chat. Restart Codex if the skill is missing. The agent tries to open the panel on the right. If unavailable, follow the local link in chat. The current panel UI is in Chinese.
+<details>
+<summary>Skill only, without a Windows shortcut</summary>
+
+After installing Node.js, paste this into Codex. Choose one install method and use it for updates and removal.
+
+```text
+Use $skill-installer to install intent-panel from https://github.com/shirahaofficial/IntentPanel/tree/main/intent-panel.
+```
+
+</details>
 
 ## Try a change
 

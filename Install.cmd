@@ -2,7 +2,7 @@
 setlocal
 chcp 65001 >nul
 cd /d "%~dp0"
-echo IntentPanel v0.1.0 - Install for this Windows user
+echo IntentPanel v0.1.1 - Install for this Windows user
 where node >nul 2>nul
 if errorlevel 1 (
   echo Please install Node.js LTS from https://nodejs.org/ and retry.

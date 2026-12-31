@@ -1,28 +1,41 @@
 # IntentPanel
 
-[English](README.en.md) · [下载 Windows 安装包 · v0.1.0](https://github.com/shirahaofficial/IntentPanel/releases/download/v0.1.0/IntentPanel-v0.1.0.zip) · [MIT](LICENSE)
+[English](README.en.md) · [下载 Windows 安装包 · v0.1.1](https://github.com/shirahaofficial/IntentPanel/releases/download/v0.1.1/IntentPanel-v0.1.1.zip) · [MIT](LICENSE)
 
 边和 Codex 聊，边在旁边看它记住了什么。直接说「把每周一上午改成周五下午，再加一个分类筛选」，就能在原文里看到改动。点错了可以撤销。
 
 ![绿色为新增，蓝色为修改，删除的文字带删除线](docs/changes.jpg)
 
-也可以在 Codex 聊天框粘贴下面这句话安装。需先安装 Node.js。两种安装方式任选其一，后续更新和卸载请沿用原安装方式。
+## Windows 安装与打开
 
-~~~text
-请用 $skill-installer 安装 https://github.com/shirahaofficial/IntentPanel/tree/main/intent-panel 中的 intent-panel，然后告诉我怎么打开。
-~~~
+1. 准备 [Node.js 长期支持版](https://nodejs.org/)（22.13 或更新版本，带内置 SQLite）。无需另外安装 npm 包或申请 API Key。
+2. [下载 v0.1.1 安装包](https://github.com/shirahaofficial/IntentPanel/releases/download/v0.1.1/IntentPanel-v0.1.1.zip)，完整解压，双击 **Install.cmd**。默认给当前 Windows 用户安装，项目之间的需求各自保存。
+3. 选择一种打开方式。
 
-## Windows 快速开始
+| 想做什么 | 从哪里打开 |
+| --- | --- |
+| 边聊边整理 | 在 Codex 打开项目，新建聊天，输入「打开需求面板」。 |
+| 自己看或改需求 | 按 **Win**，搜索 **IntentPanel**，选择和 Codex 相同的项目根文件夹。 |
+| 开始菜单找不到 | 双击解压目录的 **Open.cmd**，也可把项目文件夹拖到它上面。 |
 
-1. 电脑上需要 Codex 和 [Node.js 长期支持版](https://nodejs.org/)，最低 22.13，须包含 `node:sqlite`。无需 npm 安装依赖，也无需单独的 API Key。
-2. 完整解压 [IntentPanel-v0.1.0.zip](https://github.com/shirahaofficial/IntentPanel/releases/download/v0.1.0/IntentPanel-v0.1.0.zip)，双击 **Install.cmd**。看到安装成功后，在 Codex 打开你的项目文件夹，新建聊天。
-3. 在聊天框输入下面这句话。也可以输入 `$` 搜索 `intent-panel`。
+独立入口用默认浏览器，不消耗模型调用。选错文件夹会出现另一份清单。切回 Codex 时，在同一个项目继续聊天，即可读取已保存的修改。客户端支持时，Agent 可以把面板打开在右侧，否则使用本机链接。
+
+**没有自动打开？** 在聊天里直接粘贴下面一行，即使输入 `$` 没出现菜单也可以试。仍未识别就重启 Codex，双击 **Check.cmd** 检查本安装器的安装文件和环境。检查成功不代表客户端已刷新。
 
 ```text
-$intent-panel 打开需求面板。我想做一个不用登录的记账工具，先整理需求。
+$intent-panel 打开需求面板，帮我整理项目需求。
 ```
 
-这是一个 Agent Skill。安装后从聊天调用，没有独立桌面图标。如果没找到，完全退出再打开 Codex。面板优先在客户端右侧打开，客户端不支持时点击聊天里的本机链接。当前面板使用中文。
+<details>
+<summary>只安装 Skill，不用 Windows 开始菜单</summary>
+
+装好 Node.js 后，可将这句话发给 Codex。与上面的安装方式任选其一。更新、卸载请沿用原安装方式。
+
+```text
+请用 $skill-installer 安装 https://github.com/shirahaofficial/IntentPanel/tree/main/intent-panel 中的 intent-panel。
+```
+
+</details>
 
 ## 试着改一次需求
 
