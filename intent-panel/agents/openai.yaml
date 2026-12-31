@@ -1,0 +1,4 @@
+interface:
+  display_name: "IntentPanel 需求面板"
+  short_description: "边聊边整理项目需求，在右侧面板编辑、核对改动并确认执行范围"
+  default_prompt: "请用 $intent-panel 打开需求面板，先帮我整理想法，等我明确确认再执行。"

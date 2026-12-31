@@ -1,0 +1,10 @@
+.intent-panel/
+.agents/
+.env*
+*.sqlite*
+node_modules/
+*.log
+*.zip
+.DS_Store
+Thumbs.db
+IntentPanel-*.md
